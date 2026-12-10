@@ -55,6 +55,14 @@ Lookup table: concern → repo(s) → spec file(s). Use this to find where to go
 |---|---|---|
 | Product documentation (install, configure, use) | openshift-docs (branch: standalone-otel-docs-main) | — |
 
+## CI Test Selection
+
+| Concern | Repo | Spec Files |
+|---|---|---|
+| Test prerequisite labels (`requires-*`) | opentelemetry-operator (`tests/e2e*/*/chainsaw-test.yaml`) | `what/ci-test-selection.md`, `how/ci-test-selection.md` |
+| Test runner capability selector | openshift/release (`ci-operator/step-registry/distributed-tracing/tests/opentelemetry/`) | `what/ci-test-selection.md`, `how/ci-test-selection.md` |
+| Job capability declarations (`CAPABILITIES` env) | openshift/release (`ci-operator/config/openshift/open-telemetry-opentelemetry-operator/`) | `how/ci-test-selection.md` |
+
 ## Workspace Tooling
 
 | Concern | Repo | Spec Files |

@@ -38,6 +38,8 @@ AI agents. Content is optimized for precision and machine consumption.
 | Understand RHEL metering | `what/rhel-metering.md` |
 | Understand 3.12 new components | `what/collector-3.12-components.md` |
 | Understand periodic-agent deployment tooling | `what/deploy-periodic-agent.md` |
+| Understand CI test selection and prerequisites | `what/ci-test-selection.md` |
+| Navigate CI test selection implementation | `how/ci-test-selection.md` |
 | Navigate periodic-agent tooling code | `how/deploy-periodic-agent.md` |
 | Find which repo to edit | `how/repo-map.md` |
 | Understand repo layout | `how/project-structure.md` |
@@ -53,6 +55,7 @@ AI agents. Content is optimized for precision and machine consumption.
 | `what/tls-profile.md` | `how/repo-map.md` (Operator and Collector sections) |
 | `what/productization.md` | `how/build-pipeline.md`, `how/repo-map.md` (Productization section) |
 | `what/deploy-periodic-agent.md` | `how/deploy-periodic-agent.md` |
+| `what/ci-test-selection.md` | `how/ci-test-selection.md` |
 
 ## Conventions
 
